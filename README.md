@@ -8,7 +8,7 @@ This project utilizes machine learning techniques to predict bacterial pathogeni
 - **Preprocessing**: Cleaning sequences and extracting k-mers (`k=7`) and generating Chaos Game Representation (CGR) matrices.
 - **Analysis**: Exploratory Data Analysis (EDA) using CGR plots, Multidimensional Scaling (MDS), and Principal Component Analysis (PCA).
 - **Modeling**: Random Forest Classifier for binary classification.
-- **Performance**: Model evaluation shows a mean accuracy of ~88%.
+- **Performance**: 10-fold Stratified CV mean accuracy of 90.0% (87.5% on the 80/20 holdout test split).
 
 ## Prerequisites
 - **Python 3**
@@ -51,7 +51,7 @@ Open and run `main.ipynb`. This notebook handles the core pipeline:
 Continue running cells in `main.ipynb` to:
 - **Load Data**: Reads the generated CGR plots/matrices.
 - **Dimensionality Reduction**: Performs MDS and PCA (via `utilities.py`) to visualize clusters and nucleotide-content correlations.
-- **Train Model**: Trains and evaluates a Random Forest Classifier (10-fold CV and 80/20 train-test splits).
+- **Train Model**: Trains and evaluates a Random Forest Classifier (10-fold Stratified CV and 80/20 train-test split).
 - **Evaluation**: Outputs confusion matrices and accuracy scores.
 
 ## Project Structure
