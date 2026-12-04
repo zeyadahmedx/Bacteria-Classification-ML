@@ -6,16 +6,24 @@ __pycache__/
 *.pyc
 
 # Jupyter Notebooks
-.ipynb_checkpoints
+.ipynb_checkpoints/
 
 # Virtual Environments
 venv/
+.venv/
 env/
 .env/
 
-# Generated Script
+# Generated Scripts & Intermediate Files
 script.sh
-
-# Temporary download files
-*.zip
 extracted.txt
+*.zip
+
+# Downloaded Genomes & Generated Artifacts (reproduced via data_collection.ipynb & main.ipynb)
+patho_dataset/
+non_dataset/
+patho_target/
+non_target/
+patho_repr/
+non_repr/
+plots/
